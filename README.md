@@ -9,14 +9,6 @@ Outside of coursework I'm usually tinkering with open-source ML repos, automatin
 📍 Lyon, France &nbsp;·&nbsp; 🔗 [LinkedIn](https://linkedin.com/in/rayane-youbi) &nbsp;·&nbsp; 📫 rayane.youbi@gmail.com
 
 ---
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rayanemy&theme=nightowl" />
-  <!--
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=rayanemy&theme=tokyonight&hide_border=true" height="165" />
-  -->
-</p>
-
----
 ###
 
 **ML & AI**
