@@ -1,6 +1,6 @@
 # Hey, I'm Rayane 👋
 
-Computer Science student at [INSA Lyon](https://www.insa-lyon.fr/en/) (MEng, Year 3/5), building things at the intersection of machine learning, computer vision, and distributed systems. Previously built an AI-powered fraud detection system at Attijariwafa Bank (3rd largest in Africa), and placed Top 5 at the IBM France AI-thon. This December, I'm competing at ICPC SWERC 2026.
+Computer Science student at [INSA Lyon](https://www.insa-lyon.fr/fr/) (MEng, Year 3/5), building things at the intersection of machine learning, computer vision, and distributed systems. Previously built an AI-powered fraud detection system at Attijariwafa Bank (3rd largest in Africa), and placed Top 5 at the IBM France AI-thon. This December, I'm competing at ICPC SWERC 2026.
 
 Outside of coursework I'm usually tinkering with open-source ML repos, automating my workflow with AI agents, or reading whatever new paper just dropped on arXiv. I have a soft spot for AI and machine learning, and for the engineering that makes them fast & reliable.
 
