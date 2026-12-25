@@ -12,7 +12,7 @@ This is where I put what I build for fun, for school, or just to see if it would
 - **[shakespeare-34m](https://github.com/rayanemy/shakespeare-34m)**: a small language model I wrote from scratch and trained on my laptop. It predicts Shakespeare better than every GPT-2 model, and is much worse than them at modern English.
 - **[warehouse-perception](https://github.com/rayanemy/warehouse-perception)**: counts the items in a warehouse bin from a photo. I kept killing its workers at random to see what would break: an early version lost one photo in 5,000, the current one got through 10,000 without losing any.
 - **[gait-ml](https://github.com/rayanemy/gait-ml)**: tells normal walking from impaired walking, using a motion sensor on each foot. It grew out of [p2i](https://github.com/lpeyr/p2i), an open-source pair of connected insoles I built with five other students.
-- **[schoolwork-rag](https://github.com/rayanemy/schoolwork-rag)**: answers questions about my lecture notes, fully offline, so I don't have to upload them anywhere.
+- **[schoolwork-rag](https://github.com/rayanemy/schoolwork-rag)**: answers questions about my course PDFs, scans included, and cites the page each answer comes from, all offline. On 102 questions from my courses, it gets 82% right, and says so when they don't cover it.
 
 ### A bit more about me
 
