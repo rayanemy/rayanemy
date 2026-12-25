@@ -1,64 +1,34 @@
-# Hey, I'm Rayane 👋
+# Hi, Rayane here 👋
 
-Computer Science student at [INSA Lyon](https://www.insa-lyon.fr/fr/) (MEng, Year 3/5), building things at the intersection of machine learning, computer vision, and distributed systems. Previously built an AI-powered fraud detection system at Attijariwafa Bank (3rd largest in Africa), and placed Top 5 at the IBM France AI-thon. This December, I'm competing at ICPC SWERC 2026.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D)](https://linkedin.com/in/rayane-youbi)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rayane.youbi@gmail.com)
 
-Outside of coursework I'm usually tinkering with open-source ML repos, automating my workflow with AI agents, or reading whatever new paper just dropped on arXiv. I have a soft spot for AI and machine learning, and for the engineering that makes them fast & reliable.
+I'm a computer science student at [INSA Lyon](https://www.insa-lyon.fr/fr/). I really like machine learning, and the engineering it takes to turn a model into something that runs fast and doesn't break.
 
-🔭 Open to software engineering and machine learning internships for summer 2027.
+This is where I put what I build for fun, for school, or just to see if it would work.
 
-📍 Lyon, France &nbsp;·&nbsp; 🔗 [LinkedIn](https://linkedin.com/in/rayane-youbi) &nbsp;·&nbsp; 📫 rayane.youbi@gmail.com
+### Things I've built
 
----
-###
+- **[shakespeare-34m](https://github.com/rayanemy/shakespeare-34m)**: a small language model I wrote from scratch and trained on my laptop. It predicts Shakespeare better than every GPT-2 model, and is much worse than them at modern English.
+- **[warehouse-perception](https://github.com/rayanemy/warehouse-perception)**: counts the items in a warehouse bin from a photo. I kept killing its workers at random to see what would break: an early version lost one photo in 5,000, the current one got through 10,000 without losing any.
+- **[gait-ml](https://github.com/rayanemy/gait-ml)**: tells normal walking from impaired walking, using a motion sensor on each foot. It grew out of [p2i](https://github.com/lpeyr/p2i), an open-source pair of connected insoles I built with five other students.
+- **[schoolwork-rag](https://github.com/rayanemy/schoolwork-rag)**: answers questions about my lecture notes, fully offline, so I don't have to upload them anywhere.
+- **[marioGen-v2](https://github.com/rayanemy/marioGen-v2)**: generates platformer levels with a Markov chain. You can [look at some in your browser](https://rayanemy.github.io/marioGen-v2/).
 
-**ML & AI**
+### A bit more about me
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+- I do competitive programming, and I was on one of INSA Lyon's teams at ICPC SWERC 2026.
+- I've captained a LEGO robotics team, made Roblox games in Lua, and run a Minecraft server.
+- I speak French, English and Arabic, and some Spanish.
 
-**LLMs, Agents & MLOps**
+### What I work with
 
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat)
-![ChromaDB](https://img.shields.io/badge/Chroma-FF6B6B?style=flat&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
+**Languages:** Python, C, C++, TypeScript, SQL, Lua<br>
+**ML:** PyTorch, TensorFlow/Keras, scikit-learn, Hugging Face, YOLOv8, LangGraph, MLflow<br>
+**Backend:** FastAPI, Docker, Kubernetes, RabbitMQ, Redis, PostgreSQL, AWS, GitHub Actions
 
-**Infrastructure & Cloud**
+### Say hi :)
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat&logo=celery&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat&logo=redhatopenshift&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+Always happy to talk about ML or any of these projects: [rayane.youbi@gmail.com](mailto:rayane.youbi@gmail.com)
 
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat&logo=lua&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)
+I'm looking for a software engineering or ML internship for summer 2027.
